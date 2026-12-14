@@ -1,3 +1,5 @@
+https://micahparnass.github.io/Week-4-Homework/
+
 "What a waste of what" 
 A grid of white squares explores the question of a grid, and the futility of creating/interpreting. 
 I was trolled myself in the search for perfectly white squares, to hide the borders of the images, getting rid of the visual effect of a grid (borders).
